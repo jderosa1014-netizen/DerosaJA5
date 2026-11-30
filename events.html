@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events | Carolina Data Science Club</title>
+  <meta name="description" content="Upcoming workshops, project nights, and socials from the Carolina Data Science Club.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <svg class="logo-mark" width="21" height="22" viewBox="0 0 21 22" aria-hidden="true"><rect y="12" width="5" height="10" rx="1"/><rect x="8" y="6" width="5" height="16" rx="1"/><rect x="16" width="5" height="22" rx="1"/></svg>
+      Data Science Club
+    </a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">&#9776;</button>
+    <nav class="nav-menu" id="nav-menu" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle" id="more" type="button" aria-expanded="false" aria-controls="more-menu">More &#9662;</button>
+          <ul class="submenu" id="more-menu">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Upcoming events</h1>
+    <p class="lead">Free for all UNC students.</p>
+
+    <!-- Filters -->
+    <div class="filters" role="group" aria-label="Filter events">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-filter="workshop" aria-pressed="false">Workshops</button>
+      <button class="chip" type="button" data-filter="project" aria-pressed="false">Projects</button>
+      <button class="chip" type="button" data-filter="social" aria-pressed="false">Socials</button>
+    </div>
+
+    <!-- Events -->
+    <ul class="event-list">
+      <li data-type="workshop">
+        <article class="event-card is-link">
+          <time class="date" datetime="2026-12-03"><span class="month">Dec</span> <span class="day">3</span></time>
+          <div>
+            <h2><a href="event.html">Intro to Python Workshop</a></h2>
+            <p class="meta">Thu &middot; 6:00 PM &middot; Sitterson Hall</p>
+            <span class="tag">Workshop</span>
+          </div>
+        </article>
+      </li>
+      <li data-type="project">
+        <article class="event-card">
+          <time class="date" datetime="2026-12-08"><span class="month">Dec</span> <span class="day">8</span></time>
+          <div>
+            <h2>Kaggle Team Night</h2>
+            <p class="meta">Tue &middot; 7:00 PM &middot; Davis Library</p>
+            <span class="tag">Project</span>
+            <p class="soon">Details coming soon</p>
+          </div>
+        </article>
+      </li>
+      <li data-type="social">
+        <article class="event-card">
+          <time class="date" datetime="2026-12-10"><span class="month">Dec</span> <span class="day">10</span></time>
+          <div>
+            <h2>End-of-Semester Social</h2>
+            <p class="meta">Thu &middot; 6:30 PM &middot; Student Union</p>
+            <span class="tag">Social</span>
+            <p class="soon">Details coming soon</p>
+          </div>
+        </article>
+      </li>
+      <li data-type="workshop">
+        <article class="event-card">
+          <time class="date" datetime="2027-01-20"><span class="month">Jan</span> <span class="day">20</span></time>
+          <div>
+            <h2>Data Viz with Tableau</h2>
+            <p class="meta">Wed &middot; 6:00 PM &middot; Sitterson Hall</p>
+            <span class="tag">Workshop</span>
+            <p class="soon">Details coming soon</p>
+          </div>
+        </article>
+      </li>
+    </ul>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <p>Questions? Email <a href="mailto:dsc.club@example.com">dsc.club@example.com</a></p>
+    <p>&copy; 2026 Carolina Data Science Club</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

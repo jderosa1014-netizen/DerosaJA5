@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carolina Data Science Club</title>
+  <meta name="description" content="Workshops, team projects, and Kaggle nights for UNC students of every major.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <svg class="logo-mark" width="21" height="22" viewBox="0 0 21 22" aria-hidden="true"><rect y="12" width="5" height="10" rx="1"/><rect x="8" y="6" width="5" height="16" rx="1"/><rect x="16" width="5" height="22" rx="1"/></svg>
+      Data Science Club
+    </a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">&#9776;</button>
+    <nav class="nav-menu" id="nav-menu" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle" id="more" type="button" aria-expanded="false" aria-controls="more-menu">More &#9662;</button>
+          <ul class="submenu" id="more-menu">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container home">
+    <!-- Hero -->
+    <section class="hero card">
+      <p class="eyebrow">Carolina Data Science Club</p>
+      <h1>Learn data science by doing it.</h1>
+      <p>Weekly workshops, team projects, and Kaggle nights for students of every major. No experience needed.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="join.html">Join the club</a>
+        <a class="btn btn-secondary" href="events.html">See events</a>
+      </div>
+    </section>
+
+    <!-- Next -->
+    <section class="next-up">
+      <div class="section-head">
+        <h2>Next up</h2>
+        <a href="events.html">All events</a>
+      </div>
+      <article class="event-card is-link">
+        <time class="date" datetime="2026-12-03"><span class="month">Dec</span> <span class="day">3</span></time>
+        <div>
+          <h3><a href="event.html">Intro to Python Workshop</a></h3>
+          <p class="meta">Thu &middot; 6:00 PM &middot; Sitterson Hall</p>
+          <span class="tag">Workshop</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Photo -->
+    <img class="photo" src="images/workshop.jpg" alt="Students working together on laptops at a club workshop">
+
+    <!-- About -->
+    <section class="about card" id="about">
+      <h2>About us</h2>
+      <p>We are a student-run club at UNC for anyone curious about data. Each week we learn a new tool, work on real datasets, and help each other build projects for class, research, and resumes.</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <p>Questions? Email <a href="mailto:dsc.club@example.com">dsc.club@example.com</a></p>
+    <p>&copy; 2026 Carolina Data Science Club</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

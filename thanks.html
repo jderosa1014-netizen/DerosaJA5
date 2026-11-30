@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thanks for joining | Carolina Data Science Club</title>
+  <meta name="description" content="You're on the Carolina Data Science Club mailing list.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <svg class="logo-mark" width="21" height="22" viewBox="0 0 21 22" aria-hidden="true"><rect y="12" width="5" height="10" rx="1"/><rect x="8" y="6" width="5" height="16" rx="1"/><rect x="16" width="5" height="22" rx="1"/></svg>
+      Data Science Club
+    </a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">&#9776;</button>
+    <nav class="nav-menu" id="nav-menu" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle" id="more" type="button" aria-expanded="false" aria-controls="more-menu">More &#9662;</button>
+          <ul class="submenu" id="more-menu">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="card confirm">
+      <svg class="check" width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36"/><path d="M22 36L32 46L51 26"/></svg>
+      <h1>You're on the list!</h1>
+      <p>Thanks for joining. Watch your inbox for a welcome email and your first meeting invite.</p>
+      <a class="btn btn-primary btn-block" href="events.html">See upcoming events</a>
+      <a class="btn btn-secondary btn-block" href="index.html">Back to home</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <p>Questions? Email <a href="mailto:dsc.club@example.com">dsc.club@example.com</a></p>
+    <p>&copy; 2026 Carolina Data Science Club</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
